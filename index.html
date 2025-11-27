@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Web Interaktif Modern - Muhammad Syafii</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>Web Interaktif Modern — Muhammad Syafii</header>
+
+<nav>
+    <button onclick="scrollToSection('about')">Tentang</button>
+    <button onclick="scrollToSection('experience')">Pengalaman</button>
+    <button onclick="scrollToSection('contact')">Kontak</button>
+</nav>
+
+<section id="about" class="tab-content">
+    <h2>Tentang Saya</h2>
+    <p>Halo! Saya Muhammad Syafii, developer web yang suka membuat website interaktif dan responsif.</p>
+    <div class="card expandable" onclick="toggleCard(this)">
+        <h3>Keterampilan</h3>
+        <ul class="card-details">
+            <li>HTML & CSS</li>
+            <li>JavaScript</li>
+            <li>Responsive Design</li>
+            <li>UI/UX Design</li>
+        </ul>
+    </div>
+</section>
+
+<section id="experience" class="tab-content">
+    <h2>Pengalaman</h2>
+    <div class="card expandable" onclick="toggleCard(this)">
+        <h3>Full-Stack Developer Intern</h3>
+        <p class="card-summary">PT. Insurance Tech — Jan 2022 - Jul 2022</p>
+        <p class="card-details">Bertanggung jawab mengembangkan modul front-end dan mengintegrasikan API backend.</p>
+    </div>
+    <div class="card expandable" onclick="toggleCard(this)">
+        <h3>Full-Stack Developer</h3>
+        <p class="card-summary">PT. Invest Tech — Aug 2022 - Present</p>
+        <p class="card-details">Mengembangkan aplikasi web end-to-end menggunakan React, Node.js, dan database.</p>
+    </div>
+</section>
+
+<section id="contact" class="tab-content">
+    <h2>Kontak</h2>
+    <p>Email: muhammads@example.com</p>
+    <p>LinkedIn: <a href="#">linkedin.com/in/muhammads</a></p>
+    <p>GitHub: <a href="https://github.com/muhammadsyafiii">github.com/muhammadsyafiii</a></p>
+</section>
+
+<footer>© 2025 — Muhammad Syafii</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f0f4ff;
+  color: #1e293b;
+  scroll-behavior: smooth;
+}
+
+header {
+  background: #3b82f6;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  background: #1e40af;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav button {
+  background: none;
+  border: none;
+  color: white;
+  padding: 14px 20px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.3s;
+}
+
+nav button:hover {
+  background: #2563eb;
+}
+
+.tab-content {
+  max-width: 900px;
+  margin: 30px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  scroll-margin-top: 80px;
+}
+
+.card {
+  background: #dbeafe;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.card-details {
+  display: none;
+  margin-top: 10px;
+}
+
+.card.expandable.active .card-details {
+  display: block;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #bfdbfe;
+  font-weight: bold;
+}
+
+@media (max-width: 600px) {
+  nav {
+    flex-direction: column;
+  }
+  nav button {
+    width: 100%;
+  }
+}
